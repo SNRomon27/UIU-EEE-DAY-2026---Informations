@@ -55,8 +55,8 @@ window.SITE_CONFIG = {
       title: 'Circuit Master',
       name: 'Circuit Solving Competition',
       logo: 'assets/logos/circuit-master.png',
-      rulebook: 'https://forms.gle/GLw94zLsno2KcR4X8',
-      form: ''
+      rulebook: '',
+      form: 'https://forms.gle/GLw94zLsno2KcR4X8'
     },
     {
       title: 'Frame & Focus',
