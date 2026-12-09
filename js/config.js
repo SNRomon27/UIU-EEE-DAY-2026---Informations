@@ -49,14 +49,14 @@ window.SITE_CONFIG = {
       name: 'MATLAB Competition',
       logo: 'assets/logos/matlab.png',
       rulebook: '',
-      form: ''
+      form: 'https://forms.gle/gdhzd3mx8L7VL1Vx5'
     },
     {
       title: 'Circuit Master',
       name: 'Circuit Solving Competition',
       logo: 'assets/logos/circuit-master.png',
       rulebook: '',
-      form: ''
+      form: 'https://forms.gle/4jKNL8q7ZW5tB44o9'
     },
     {
       title: 'Frame & Focus',
