@@ -42,7 +42,7 @@ window.SITE_CONFIG = {
       name: 'VLSI Design Competition',
       logo: 'assets/logos/vlsi-champs.png',
       rulebook: '',
-      form: ''
+      form: 'https://forms.gle/67ZAj6XVZSbF3RVt7'
     },
     {
       title: 'MATLAB: Simulate & Innovate',
