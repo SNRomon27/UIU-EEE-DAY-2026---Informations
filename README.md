@@ -89,6 +89,7 @@ css/styles.css           design (colours taken from the official poster)
 js/config.js             ← links: the only file you normally edit
 js/app.js                builds the On-Day button and the competitions table from config.js
 assets/poster.jpg        event poster (2000 px) + poster-1200.jpg for phones
+assets/eee-day-logo.webp event logo shown in the header
 assets/logos/*.png       competition logos, cut from the poster
 assets/fonts/            Space Grotesk and Saira Condensed (SIL Open Font License)
 tests/config.test.js     checks config.js (npm test)
