@@ -12,7 +12,7 @@ A one-page website for **UIU EEE Day 2026 (26 December 2026)**. It shows:
 
    The seven competitions are Rob Kicks, Line Follower Robot, Nano Bot Warzone, VLSI Champs, MATLAB: Simulate & Innovate, Circuit Master, and Frame & Focus.
 
-It is a plain static site (HTML, CSS and a little JavaScript) with no build step and no third-party requests. Fonts are self-hosted, so the page loads quickly on mobile data: about 256 KB on a phone and 418 KB on a desktop.
+It is a plain static site (HTML, CSS and a little JavaScript) with no build step and no third-party requests. Fonts are self-hosted, so the page loads quickly on mobile data: about 282 KB on a phone and 444 KB on a desktop.
 
 ## Adding or changing links
 
@@ -61,7 +61,7 @@ Node 22 is enough; nothing needs to be installed. The tests check that:
 - no link is a Google Form editor link or a Google Sheet;
 - the page loads nothing from other websites.
 
-GitHub runs the same tests on every push to `main` and on every pull request, and does not deploy if any fail.
+GitHub also runs these tests after every push (see *Publishing* below).
 
 ## Preview on your computer
 
@@ -71,15 +71,18 @@ npm run serve
 
 This needs Python 3. Then open <http://localhost:8080>.
 
-## Publishing on GitHub Pages
+## Publishing (GitHub Pages)
 
-Deployment is automatic: every push to `main` runs the tests and then publishes the site with [`.github/workflows/pages.yml`](.github/workflows/pages.yml). Only `index.html`, `css/`, `js/` and `assets/` are published.
+The site is live at **<https://snromon27.github.io/UIU-EEE-DAY-2026---Informations/>**.
 
-One-time setup:
+GitHub Pages publishes it straight from this repository. The setting is in *Settings → Pages → Build and deployment*:
 
-1. **Make the repository public** (*Settings → General → Danger Zone → Change visibility*). GitHub Pages is free only for public repositories. Private repositories need a paid plan (GitHub Pro, Team or Enterprise). Nothing in this repository is secret: it holds only the poster, logos and public links.
-2. *Settings → Pages → Build and deployment → Source:* choose **GitHub Actions**.
-3. Push to `main` (or re-run the workflow from the *Actions* tab). The site appears at `https://<owner>.github.io/<repository>/`.
+- **Source:** Deploy from a branch
+- **Branch:** `claude/eloquent-bohr-dy78p7`, folder **/ (root)**
+
+Every commit to that branch republishes the site within a minute or two. You can watch progress in the *Actions* tab ("pages build and deployment"). The repository must stay **public** for GitHub Pages to be free.
+
+After every push, GitHub also runs the link checks (the "Check links" run in the *Actions* tab). A red ✗ next to a commit means a link in `js/config.js` needs fixing, and the run shows which one. The site is published even when this check fails, so fix it promptly.
 
 ## Files
 
