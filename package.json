@@ -1,0 +1,10 @@
+{
+  "name": "uiu-eee-day-2026-informations",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Information site for UIU EEE Day 2026: poster, on-day registration, rule books and registration forms",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "serve": "python3 -m http.server 8080"
+  }
+}
