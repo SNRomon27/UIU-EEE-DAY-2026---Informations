@@ -9,7 +9,7 @@
  */
 window.SITE_CONFIG = {
   /** Google Form for on-day registration. */
-  ON_DAY_FORM: '',
+  ON_DAY_FORM: 'https://forms.gle/oW8Jq8kQoeL641G58',
 
   /** Optional: link to the live registration dashboard. Leave '' to hide the button. */
   DASHBOARD_URL: '',
