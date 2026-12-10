@@ -12,7 +12,7 @@ window.SITE_CONFIG = {
   ON_DAY_FORM: 'https://forms.gle/oW8Jq8kQoeL641G58',
 
   /** Optional: link to the live registration dashboard. Leave '' to hide the button. */
-  DASHBOARD_URL: '',
+  DASHBOARD_URL: 'https://snromon27.github.io/UIU-EEE-DAY-2026---Registration-Dashboard/',
 
   /** The competitions, in poster order. */
   SEGMENTS: [
