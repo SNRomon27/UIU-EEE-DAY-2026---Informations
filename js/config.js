@@ -14,6 +14,16 @@ window.SITE_CONFIG = {
   /** Optional: link to the live registration dashboard. Leave '' to hide the button. */
   DASHBOARD_URL: 'https://snromon27.github.io/UIU-EEE-DAY-2026---Registration-Dashboard/',
 
+  /** Countdown under the poster. The +06:00 offset pins it to Bangladesh time for every visitor. */
+  EVENT: {
+    start: '2026-12-26T00:00:00+06:00', // the countdown runs to this moment
+    end: '2026-12-27T00:00:00+06:00',   // until here the page says "EEE Day is here"; after it, "thank you"
+    timeZone: 'Asia/Dhaka'
+  },
+
+  /** Prize pool card next to the countdown. Leave '' to hide the card. */
+  PRIZE_POOL: 'BDT 55K',
+
   /** The competitions, in poster order. */
   SEGMENTS: [
     {

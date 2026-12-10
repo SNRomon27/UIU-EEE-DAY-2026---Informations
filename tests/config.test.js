@@ -76,3 +76,27 @@ test('page loads nothing from third-party sites', () => {
   assert.ok(!external.test(html), 'index.html loads an external resource');
   assert.ok(!external.test(css), 'styles.css loads an external resource');
 });
+
+test('countdown dates are valid Bangladesh-time moments, end after start', () => {
+  assert.ok(CFG.EVENT && typeof CFG.EVENT === 'object', 'EVENT is missing');
+  for (const key of ['start', 'end']) {
+    assert.match(CFG.EVENT[key], /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\+06:00$/,
+      `EVENT.${key} must look like 2026-12-26T00:00:00+06:00`);
+    assert.ok(!Number.isNaN(Date.parse(CFG.EVENT[key])), `EVENT.${key} is not a real date`);
+  }
+  assert.ok(Date.parse(CFG.EVENT.end) > Date.parse(CFG.EVENT.start), 'EVENT.end must be after EVENT.start');
+  assert.equal(CFG.EVENT.timeZone, 'Asia/Dhaka');
+});
+
+test('prize pool is text (or empty to hide the card)', () => {
+  assert.equal(typeof CFG.PRIZE_POOL, 'string', "PRIZE_POOL must be text, e.g. 'BDT 55K'");
+  assert.ok(CFG.PRIZE_POOL.length <= 24, 'PRIZE_POOL is too long for the card');
+});
+
+test('every element the script uses exists on the page', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const js = fs.readFileSync(path.join(ROOT, 'js/app.js'), 'utf8');
+  const ids = new Set([...js.matchAll(/\$\('([\w-]+)'\)|setText\('([\w-]+)'/g)].map((m) => m[1] || m[2]));
+  assert.ok(ids.size >= 10);
+  for (const id of ids) assert.ok(html.includes(`id="${id}"`), `index.html has no element with id="${id}"`);
+});

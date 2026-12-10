@@ -33,8 +33,8 @@
   </header>
 
   <main id="main">
-    <!-- 1 · POSTER -->
-    <section class="wrap hero" aria-label="Event poster">
+    <!-- 1 · POSTER, COUNTDOWN, PRIZE POOL -->
+    <section class="wrap hero" aria-label="Event poster, countdown and prize pool">
       <figure class="poster">
         <a class="poster__frame" href="assets/poster.jpg" target="_blank" rel="noopener" aria-label="Open the EEE Day 2026 poster in full size">
           <img src="assets/poster.jpg"
@@ -45,6 +45,32 @@
         </a>
       </figure>
       <h1 class="sr-only">UIU EEE Day 2026: registration and rule books</h1>
+
+      <!-- countdown + prize pool (same cards as the registration dashboard) -->
+      <div class="overview">
+        <div class="card when">
+          <p class="label">Event day</p>
+          <p class="date">
+            <svg viewBox="0 0 24 24" class="icon" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>
+            <time id="event-date" datetime="2026-12-26">26 December 2026</time>
+            <span class="date__dow" id="event-dow"></span>
+          </p>
+          <div class="countdown" id="countdown" role="timer" aria-label="Time remaining until EEE Day 2026">
+            <div class="cd"><b id="cd-days">--</b><span>Days</span></div>
+            <div class="cd"><b id="cd-hours">--</b><span>Hours</span></div>
+            <div class="cd"><b id="cd-mins">--</b><span>Minutes</span></div>
+            <div class="cd"><b id="cd-secs">--</b><span>Seconds</span></div>
+          </div>
+          <p class="countdown__msg" id="countdown-msg" hidden></p>
+        </div>
+
+        <div class="card prize" id="prize-card">
+          <svg class="icon prize__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3.5h8v6a4 4 0 0 1-8 0z"/><path d="M8 5.5H5.2a2.8 2.8 0 0 0 2.9 4.2M16 5.5h2.8a2.8 2.8 0 0 1-2.9 4.2"/><path d="M12 13.5v3.5M9 20.5h6M10 17h4l.6 3.5H9.4z"/></svg>
+          <p class="label">Total prize pool</p>
+          <p class="prize__amt"><span class="prize__cur" id="prize-cur">BDT</span><span id="prize-amt">55K</span></p>
+          <p class="prize__sub" id="prize-sub">Across 7 competitions</p>
+        </div>
+      </div>
     </section>
 
     <!-- 2 · ON-DAY REGISTRATION -->

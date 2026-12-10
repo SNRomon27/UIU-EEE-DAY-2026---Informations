@@ -107,7 +107,60 @@
     });
   }
 
+  /* ---- countdown + prize pool (same behaviour as the registration dashboard) ---- */
+
+  function setupPrize() {
+    var text = String(CFG.PRIZE_POOL || '').trim();
+    if (!text) { $('prize-card').hidden = true; return; }
+    var m = text.match(/^([A-Za-z]{2,4}\.?|৳)\s*(.+)$/); // "BDT 55K" -> "BDT" + "55K"
+    $('prize-cur').textContent = m ? m[1] : '';
+    $('prize-amt').textContent = m ? m[2] : text;
+    $('prize-sub').textContent = 'Across ' + (CFG.SEGMENTS || []).length + ' competitions';
+  }
+
+  var EVENT = CFG.EVENT || {};
+  var START = Date.parse(EVENT.start);
+  var END = Date.parse(EVENT.end);
+
+  function setupEventDate() {
+    try {
+      var d = new Date(START), tz = EVENT.timeZone;
+      var label = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: tz }).format(d);
+      var dow = new Intl.DateTimeFormat('en-GB', { weekday: 'long', timeZone: tz }).format(d);
+      var iso = new Intl.DateTimeFormat('en-CA', { year: 'numeric', month: '2-digit', day: '2-digit', timeZone: tz }).format(d);
+      $('event-date').textContent = label;
+      $('event-date').setAttribute('datetime', iso);
+      $('event-dow').textContent = dow;
+    } catch (e) { /* keep the static fallback text from index.html */ }
+  }
+
+  function pad(n) { return n < 10 ? '0' + n : String(n); }
+  function setText(id, text) { var el = $(id); if (el.textContent !== text) el.textContent = text; }
+
+  function tickCountdown() {
+    var now = Date.now(), diff = START - now;
+    var box = $('countdown'), msg = $('countdown-msg');
+    if (isNaN(START)) { box.hidden = true; return; }
+    if (diff > 0) {
+      var s = Math.floor(diff / 1000);
+      setText('cd-days', pad(Math.floor(s / 86400)));
+      setText('cd-hours', pad(Math.floor((s % 86400) / 3600)));
+      setText('cd-mins', pad(Math.floor((s % 3600) / 60)));
+      setText('cd-secs', pad(s % 60));
+      box.hidden = false;
+      msg.hidden = true;
+    } else {
+      box.hidden = true;
+      msg.hidden = false;
+      msg.textContent = now < END ? 'EEE Day is here — see you there!' : 'Thank you for being part of EEE Day 2026.';
+    }
+  }
+
   renderDashboardLink();
   renderOnDay();
   renderSegments();
+  setupPrize();
+  setupEventDate();
+  tickCountdown();
+  setInterval(tickCountdown, 1000);
 })();

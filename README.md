@@ -2,7 +2,7 @@
 
 A one-page website for **UIU EEE Day 2026 (26 December 2026)**. It shows:
 
-1. **The event poster**, full width.
+1. **The event poster**, full width, with a **countdown** to 26 December 2026 and the **total prize pool** (BDT 55K) underneath: the same two cards as the registration dashboard.
 2. **On-Day Registration**: a button to the Google Form for registering on the day.
 3. **Rule Books & Registration**: a three-column table with one row per competition:
 
@@ -34,6 +34,15 @@ SEGMENTS: [
 ]
 ```
 
+The countdown and the prize pool are set in the same file:
+
+```js
+EVENT: { start: '2026-12-26T00:00:00+06:00', end: '2026-12-27T00:00:00+06:00', timeZone: 'Asia/Dhaka' },
+PRIZE_POOL: 'BDT 55K',   // '' hides the prize card
+```
+
+Keep these the same as in the dashboard's `js/config.js` so both sites agree.
+
 - If a link is left as `''`, the page shows **"Coming soon"** in its place, so you can publish before every link is ready.
 - Only `https://` links are used. Anything else is treated as missing.
 - Every link opens in a new tab.
@@ -59,6 +68,7 @@ Node 22 is enough; nothing needs to be installed. The tests check that:
 - every logo file exists;
 - every link is empty or a valid `https://` link;
 - no link is a Google Form editor link or a Google Sheet;
+- the countdown dates are valid and the prize pool is set;
 - the page loads nothing from other websites.
 
 GitHub also runs these tests after every push (see *Publishing* below).

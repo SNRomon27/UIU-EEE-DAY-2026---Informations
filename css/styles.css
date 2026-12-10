@@ -149,6 +149,65 @@ h2 {
 .poster__frame:hover { transform: translateY(-2px); box-shadow: 0 50px 100px -44px rgba(0, 0, 0, 0.9), 0 0 80px -20px rgba(249, 106, 41, 0.45); }
 .poster img { display: block; width: 100%; height: auto; border-radius: 16px; background: var(--bg-deep); }
 
+/* ---------- countdown + prize pool (copied from the registration dashboard) ---------- */
+.label {
+  font-family: var(--display); font-size: 15px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--text-2);
+}
+.overview {
+  display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: clamp(12px, 1.8vw, 18px); margin-top: clamp(24px, 4vw, 40px);
+}
+.overview > .card { padding: clamp(18px, 2.4vw, 26px); min-width: 0; }
+
+.when { display: flex; flex-direction: column; gap: 16px; }
+.date { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: clamp(18px, 2vw, 22px); font-weight: 600; }
+.date .icon { width: 22px; height: 22px; stroke-width: 1.7; color: var(--orange); }
+.date__dow { color: var(--text-2); font-weight: 400; }
+.date__dow:empty { display: none; }
+.date__dow::before { content: "·"; margin-right: 10px; color: var(--text-3); }
+
+.countdown { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(8px, 1.2vw, 12px); margin-top: auto; }
+.cd {
+  position: relative; display: flex; flex-direction: column; align-items: center; gap: 4px;
+  padding: clamp(12px, 1.6vw, 16px) 4px clamp(10px, 1.4vw, 13px);
+  background: linear-gradient(180deg, #0f4556, var(--card-2) 55%, #0a3544);
+  border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+}
+.cd::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: linear-gradient(90deg, var(--band-hi), var(--band-line)); }
+.cd b {
+  font-size: clamp(30px, 4.2vw, 48px); font-weight: 700; line-height: 1; letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums; /* ticks every second: digits must not shift width */
+}
+.cd span { font-family: var(--display); font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--text-2); }
+.countdown__msg {
+  padding: 16px 20px; border-radius: 12px; margin-top: auto;
+  font-family: var(--display); font-size: clamp(22px, 2.8vw, 30px); font-weight: 700; text-transform: uppercase; letter-spacing: 0.02em;
+  background: linear-gradient(90deg, rgba(249, 106, 41, 0.22), transparent); border: 1px solid rgba(249, 106, 41, 0.45);
+}
+
+.prize {
+  position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: center; gap: 4px;
+  background:
+    radial-gradient(320px 220px at 0% 0%, rgba(252, 194, 58, 0.12), transparent 70%),
+    linear-gradient(160deg, #0d3d4d, var(--card) 60%);
+  border-color: rgba(252, 194, 58, 0.45);
+}
+.prize::before { /* gold stripes in the corner, echoing the poster's slashes */
+  content: ""; position: absolute; right: -6px; bottom: 14px; width: 74px; height: 12px;
+  background: repeating-linear-gradient(-60deg, rgba(252, 194, 58, 0.55) 0 3px, transparent 3px 8px);
+}
+.prize__icon { width: 44px; height: 44px; color: var(--gold); stroke-width: 1.5; margin-bottom: 6px; }
+.prize .label { color: var(--gold); }
+.prize__amt {
+  display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap;
+  font-family: var(--display); font-weight: 800; line-height: 0.95; color: #fff;
+  font-size: clamp(54px, 6.4vw, 80px); letter-spacing: 0.01em;
+  text-shadow: 0 0 34px rgba(252, 194, 58, 0.35);
+}
+.prize__cur { font-size: 0.42em; font-weight: 700; letter-spacing: 0.08em; color: var(--gold); }
+.prize__sub { margin-top: 8px; color: var(--text-2); font-size: 15px; }
+
 /* ---------- sections ---------- */
 .section { margin-top: clamp(40px, 6.5vw, 80px); }
 .section__head { margin-bottom: 20px; }
@@ -191,6 +250,9 @@ h2 {
 
 /* ---------- responsive ---------- */
 @media (max-width: 720px) {
+  .overview { grid-template-columns: 1fr; }
+  .cd { border-radius: 10px; }
+  .cd span { font-size: 11.5px; letter-spacing: 0.08em; }
   .onday__action, .onday__action .btn { width: 100%; }
   .segs thead th { padding: 10px 12px; font-size: 14px; letter-spacing: 0.06em; }
   .segs tbody th, .segs td { padding: 12px; }
