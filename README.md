@@ -12,7 +12,7 @@ A one-page website for **UIU EEE Day 2026 (26 December 2026)**. It shows:
 
    The seven competitions are Rob Kicks, Line Follower Robot, Nano Bot Warzone, VLSI Champs, MATLAB: Simulate & Innovate, Circuit Master, and Frame & Focus.
 
-It is a plain static site (HTML, CSS and a little JavaScript) with no build step and no third-party requests. Fonts are self-hosted, so the page loads quickly on mobile data: about 282 KB on a phone and 444 KB on a desktop.
+It is a plain static site (HTML, CSS and a little JavaScript) with no build step and no third-party requests. Fonts are self-hosted, so the page loads quickly on mobile data: about 362 KB on a phone and 519 KB on a desktop.
 
 ## Adding or changing links
 
@@ -103,14 +103,14 @@ js/config.js             ← links: the only file you normally edit
 js/app.js                builds the On-Day button and the competitions table from config.js
 assets/poster.jpg        event poster (2000 px) + poster-1200.jpg for phones
 assets/eee-day-logo.webp event logo shown in the header
-assets/logos/*.png       competition logos, cut from the poster
+assets/logos/*.webp      official competition logos (transparent, 160 px tall)
 assets/fonts/            Space Grotesk and Saira Condensed (SIL Open Font License)
 tests/config.test.js     checks config.js (npm test)
 ```
 
 ### Replacing a logo
 
-The logos were cut from the poster. If you have the original artwork, export each logo as a PNG with a transparent background, about 80–100 px tall (or SVG), and keep the same filename in `assets/logos/`. The table scales the logo to fit, so the exact width does not matter.
+The logos are the official artwork, trimmed to the logo and resized to 160 px tall (WebP with a transparent background, under 25 KB each). They have white lettering, so they are made for this dark page. To replace one, export it the same way (WebP or PNG, transparent background, about 160 px tall) and either keep the same filename in `assets/logos/` or change its `logo:` path in `js/config.js`. The table scales the logo to fit, so the exact width does not matter. The registration dashboard uses the same files.
 
 ### Updating the poster
 

@@ -29,49 +29,49 @@ window.SITE_CONFIG = {
     {
       title: 'Rob Kicks',
       name: 'Soccer Bot Competition',
-      logo: 'assets/logos/rob-kicks.png',
+      logo: 'assets/logos/rob-kicks.webp',
       rulebook: '',
       form: ''
     },
     {
       title: 'Line Follower Robot',
       name: 'Line Following Race',
-      logo: 'assets/logos/line-follower.png',
+      logo: 'assets/logos/line-follower.webp',
       rulebook: '',
       form: ''
     },
     {
       title: 'Nano Bot Warzone',
       name: 'Nano Battlebot Competition',
-      logo: 'assets/logos/nano-bot-warzone.png',
+      logo: 'assets/logos/nano-bot-warzone.webp',
       rulebook: '',
       form: ''
     },
     {
       title: 'VLSI Champs',
       name: 'VLSI Design Competition',
-      logo: 'assets/logos/vlsi-champs.png',
+      logo: 'assets/logos/vlsi-champs.webp',
       rulebook: '',
       form: 'https://forms.gle/67ZAj6XVZSbF3RVt7'
     },
     {
       title: 'MATLAB: Simulate & Innovate',
       name: 'MATLAB Competition',
-      logo: 'assets/logos/matlab.png',
+      logo: 'assets/logos/matlab.webp',
       rulebook: '',
       form: 'https://forms.gle/RswxbgTNdwiSupmGA'
     },
     {
       title: 'Circuit Master',
       name: 'Circuit Solving Competition',
-      logo: 'assets/logos/circuit-master.png',
+      logo: 'assets/logos/circuit-master.webp',
       rulebook: '',
       form: 'https://forms.gle/GLw94zLsno2KcR4X8'
     },
     {
       title: 'Frame & Focus',
       name: 'Mobile Photography Competition',
-      logo: 'assets/logos/frame-and-focus.png',
+      logo: 'assets/logos/frame-and-focus.webp',
       rulebook: '',
       form: ''
     }
