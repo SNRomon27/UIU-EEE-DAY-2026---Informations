@@ -51,7 +51,7 @@ window.SITE_CONFIG = {
       title: 'VLSI Champs',
       name: 'VLSI Design Competition',
       logo: 'assets/logos/vlsi-champs.webp',
-      rulebook: '',
+      rulebook: 'https://drive.google.com/file/d/1pgBlf6D0OlGrl9E2fhllr_lAv3s62jL9/view?usp=sharing',
       form: 'https://forms.gle/67ZAj6XVZSbF3RVt7'
     },
     {
