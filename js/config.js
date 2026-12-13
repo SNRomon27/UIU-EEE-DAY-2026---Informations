@@ -4,6 +4,7 @@
  * Paste each Google Form / rule book link between the quotes, e.g.
  *     form: 'https://forms.gle/AbCdEf123',
  * Leave a link as '' and the page shows "Coming soon" in its place.
+ * Set rulebook: false for a competition that has no rule book: its Rule Book cell is left empty.
  * Only https:// links are accepted (anything else is ignored and also shown as "Coming soon").
  * Run `npm test` before publishing: it checks every link and logo.
  */
@@ -65,7 +66,7 @@ window.SITE_CONFIG = {
       title: 'Circuit Master',
       name: 'Circuit Solving Competition',
       logo: 'assets/logos/circuit-master.webp',
-      rulebook: '',
+      rulebook: false, // no rule book for this competition: the cell stays empty
       form: 'https://forms.gle/GLw94zLsno2KcR4X8'
     },
     {

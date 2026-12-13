@@ -95,7 +95,14 @@
       th.appendChild(img);
 
       var tdRules = document.createElement('td');
-      tdRules.appendChild(linkButton(s.rulebook, 'Rule Book', 'ghost', s.title + ' rule book', 'book'));
+      if (s.rulebook === false) { // this competition has no rule book: leave the cell empty (screen readers still get a word)
+        var none = document.createElement('span');
+        none.className = 'sr-only';
+        none.textContent = 'No rule book';
+        tdRules.appendChild(none);
+      } else {
+        tdRules.appendChild(linkButton(s.rulebook, 'Rule Book', 'ghost', s.title + ' rule book', 'book'));
+      }
 
       var tdForm = document.createElement('td');
       tdForm.appendChild(linkButton(s.form, 'Register', 'primary', s.title + ' registration form', 'form'));

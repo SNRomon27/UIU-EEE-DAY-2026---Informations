@@ -26,7 +26,7 @@ SEGMENTS: [
   {
     title: 'Rob Kicks',
     name: 'Soccer Bot Competition',
-    logo: 'assets/logos/rob-kicks.png',
+    logo: 'assets/logos/rob-kicks.webp',
     rulebook: 'https://drive.google.com/file/d/…/view', // Rule Book button
     form: 'https://forms.gle/…'                         // Register button
   },
@@ -43,6 +43,7 @@ PRIZE_POOL: 'BDT 55K',   // '' hides the prize card
 
 Keep these the same as in the dashboard's `js/config.js` so both sites agree.
 
+- A competition with no rule book at all uses `rulebook: false`: its Rule Book cell is left empty (Circuit Master is set this way).
 - If a link is left as `''`, the page shows **"Coming soon"** in its place, so you can publish before every link is ready.
 - Only `https://` links are used. Anything else is treated as missing.
 - Every link opens in a new tab.

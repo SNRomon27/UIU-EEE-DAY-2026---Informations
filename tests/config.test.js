@@ -64,7 +64,7 @@ test('every competition has a logo file that exists', () => {
 
 test('rule book and registration links are empty or valid https links', () => {
   for (const s of CFG.SEGMENTS) {
-    checkLink(s.rulebook, `${s.title} → rulebook`);
+    if (s.rulebook !== false) checkLink(s.rulebook, `${s.title} → rulebook`); // false = no rule book (empty cell)
     checkLink(s.form, `${s.title} → form`);
   }
 });
