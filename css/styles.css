@@ -241,6 +241,7 @@ h2 {
 .segs tbody tr:hover { background: rgba(92, 161, 152, 0.07); }
 .segs th:first-child { width: 40%; }
 .seg__logo { display: block; height: 58px; width: auto; max-width: 100%; object-fit: contain; object-position: left center; }
+.segs td.seg__merged { text-align: center; } /* no rule book: Register sits in the middle of both columns */
 .seg__fallback { font-family: var(--display); font-size: 22px; font-weight: 800; text-transform: uppercase; color: var(--gold); }
 
 /* ---------- footer ---------- */

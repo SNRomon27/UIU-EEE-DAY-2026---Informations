@@ -94,22 +94,29 @@
       });
       th.appendChild(img);
 
-      var tdRules = document.createElement('td');
-      if (s.rulebook === false) { // this competition has no rule book: leave the cell empty (screen readers still get a word)
+      var register = linkButton(s.form, 'Register', 'primary', s.title + ' registration form', 'form');
+      tr.appendChild(th);
+
+      if (s.rulebook === false) {
+        // No rule book for this competition: one cell across both columns, Register centred in it
+        // (screen readers still hear "No rule book").
+        var td = document.createElement('td');
+        td.colSpan = 2;
+        td.className = 'seg__merged';
         var none = document.createElement('span');
         none.className = 'sr-only';
-        none.textContent = 'No rule book';
-        tdRules.appendChild(none);
+        none.textContent = 'No rule book. ';
+        td.appendChild(none);
+        td.appendChild(register);
+        tr.appendChild(td);
       } else {
+        var tdRules = document.createElement('td');
         tdRules.appendChild(linkButton(s.rulebook, 'Rule Book', 'ghost', s.title + ' rule book', 'book'));
+        var tdForm = document.createElement('td');
+        tdForm.appendChild(register);
+        tr.appendChild(tdRules);
+        tr.appendChild(tdForm);
       }
-
-      var tdForm = document.createElement('td');
-      tdForm.appendChild(linkButton(s.form, 'Register', 'primary', s.title + ' registration form', 'form'));
-
-      tr.appendChild(th);
-      tr.appendChild(tdRules);
-      tr.appendChild(tdForm);
       tbody.appendChild(tr);
     });
   }

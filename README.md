@@ -43,7 +43,7 @@ PRIZE_POOL: 'BDT 55K',   // '' hides the prize card
 
 Keep these the same as in the dashboard's `js/config.js` so both sites agree.
 
-- A competition with no rule book at all uses `rulebook: false`: its Rule Book cell is left empty (Circuit Master is set this way).
+- A competition with no rule book at all uses `rulebook: false`: its row has no Rule Book cell and the Register button is centred across both columns (Circuit Master is set this way).
 - If a link is left as `''`, the page shows **"Coming soon"** in its place, so you can publish before every link is ready.
 - Only `https://` links are used. Anything else is treated as missing.
 - Every link opens in a new tab.
