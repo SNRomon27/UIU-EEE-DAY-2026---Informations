@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
   ON_DAY_FORM: 'https://forms.gle/oW8Jq8kQoeL641G58',
 
   /** Optional: link to the live registration dashboard. Leave '' to hide the button. */
-  DASHBOARD_URL: 'https://snromon27.github.io/UIU-EEE-DAY-2026---Registration-Dashboard/',
+  DASHBOARD_URL: '', // button removed; to bring it back paste: https://snromon27.github.io/UIU-EEE-DAY-2026---Registration-Dashboard/
 
   /** Countdown under the poster. The +06:00 offset pins it to Bangladesh time for every visitor. */
   EVENT: {
