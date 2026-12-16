@@ -39,7 +39,7 @@ window.SITE_CONFIG = {
       name: 'Line Following Race',
       logo: 'assets/logos/line-follower.webp',
       rulebook: 'https://drive.google.com/file/d/1fNANTWh2ZBB9rUG6AZUhrZ3ekqJz6UgS/view?usp=sharing',
-      form: ''
+      form: 'https://forms.gle/kAFwCB4UpsvXH8mM8'
     },
     {
       title: 'Nano Bot Warzone',
