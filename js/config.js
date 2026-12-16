@@ -38,7 +38,7 @@ window.SITE_CONFIG = {
       title: 'Line Follower Robot',
       name: 'Line Following Race',
       logo: 'assets/logos/line-follower.webp',
-      rulebook: '',
+      rulebook: 'https://drive.google.com/file/d/1fNANTWh2ZBB9rUG6AZUhrZ3ekqJz6UgS/view?usp=sharing',
       form: ''
     },
     {
