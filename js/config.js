@@ -59,7 +59,7 @@ window.SITE_CONFIG = {
       title: 'MATLAB: Simulate & Innovate',
       name: 'MATLAB Competition',
       logo: 'assets/logos/matlab.webp',
-      rulebook: '',
+      rulebook: 'https://drive.google.com/file/d/1sN4nx7TQEXhepZCyGyxUzhDYIe8ISB1y/view?usp=sharing',
       form: 'https://forms.gle/RswxbgTNdwiSupmGA'
     },
     {
