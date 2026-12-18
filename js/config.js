@@ -34,7 +34,7 @@ window.SITE_CONFIG = {
       title: 'Rob Kicks',
       name: 'Soccer Bot Competition',
       logo: 'assets/logos/rob-kicks.webp',
-      rulebook: '',
+      rulebook: 'https://drive.google.com/file/d/1ozPLp5YozsNSpGt2u_fatA_IX-KbmfvR/view?usp=sharing',
       form: ''
     },
     {
