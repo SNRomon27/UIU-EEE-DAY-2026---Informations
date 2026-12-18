@@ -35,7 +35,7 @@ window.SITE_CONFIG = {
       name: 'Soccer Bot Competition',
       logo: 'assets/logos/rob-kicks.webp',
       rulebook: 'https://drive.google.com/file/d/1ozPLp5YozsNSpGt2u_fatA_IX-KbmfvR/view?usp=sharing',
-      form: ''
+      form: 'https://forms.gle/KujqfKrcTunSa9BX9'
     },
     {
       title: 'Line Follower Robot',
