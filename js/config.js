@@ -49,7 +49,7 @@ window.SITE_CONFIG = {
       name: 'Nano Battlebot Competition',
       logo: 'assets/logos/nano-bot-warzone.webp',
       rulebook: 'https://drive.google.com/file/d/1cYQ8a43PrJPxgwMPoy87fuafPhx_ge2k/view?usp=drivesdk',
-      form: ''
+      form: 'https://forms.gle/Jwuf82bJpA5JfpLY6'
     },
     {
       title: 'VLSI Champs',
