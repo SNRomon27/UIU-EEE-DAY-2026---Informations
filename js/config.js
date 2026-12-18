@@ -25,6 +25,9 @@ window.SITE_CONFIG = {
   /** Prize pool card next to the countdown. Leave '' to hide the card. */
   PRIZE_POOL: 'BDT 55K',
 
+  /** How many competitions the prize pool covers ("Across 6 competitions" under the amount). */
+  PRIZE_COMPETITIONS: 6,
+
   /** The competitions, in poster order. */
   SEGMENTS: [
     {

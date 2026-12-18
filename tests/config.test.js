@@ -91,6 +91,8 @@ test('countdown dates are valid Bangladesh-time moments, end after start', () =>
 test('prize pool is text (or empty to hide the card)', () => {
   assert.equal(typeof CFG.PRIZE_POOL, 'string', "PRIZE_POOL must be text, e.g. 'BDT 55K'");
   assert.ok(CFG.PRIZE_POOL.length <= 24, 'PRIZE_POOL is too long for the card');
+  assert.ok(Number.isInteger(CFG.PRIZE_COMPETITIONS) && CFG.PRIZE_COMPETITIONS >= 1 && CFG.PRIZE_COMPETITIONS <= CFG.SEGMENTS.length,
+    'PRIZE_COMPETITIONS must be a whole number from 1 to the number of competitions');
 });
 
 test('every element the script uses exists on the page', () => {

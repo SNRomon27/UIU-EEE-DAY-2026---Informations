@@ -129,7 +129,8 @@
     var m = text.match(/^([A-Za-z]{2,4}\.?|৳)\s*(.+)$/); // "BDT 55K" -> "BDT" + "55K"
     $('prize-cur').textContent = m ? m[1] : '';
     $('prize-amt').textContent = m ? m[2] : text;
-    $('prize-sub').textContent = 'Across ' + (CFG.SEGMENTS || []).length + ' competitions';
+    var n = CFG.PRIZE_COMPETITIONS > 0 ? Math.floor(CFG.PRIZE_COMPETITIONS) : (CFG.SEGMENTS || []).length;
+    $('prize-sub').textContent = 'Across ' + n + (n === 1 ? ' competition' : ' competitions');
   }
 
   var EVENT = CFG.EVENT || {};

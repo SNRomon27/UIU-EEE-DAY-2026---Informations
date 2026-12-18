@@ -39,6 +39,7 @@ The countdown and the prize pool are set in the same file:
 ```js
 EVENT: { start: '2026-12-26T00:00:00+06:00', end: '2026-12-27T00:00:00+06:00', timeZone: 'Asia/Dhaka' },
 PRIZE_POOL: 'BDT 55K',   // '' hides the prize card
+PRIZE_COMPETITIONS: 6,   // "Across 6 competitions" under the amount
 ```
 
 Keep these the same as in the dashboard's `js/config.js` so both sites agree.
