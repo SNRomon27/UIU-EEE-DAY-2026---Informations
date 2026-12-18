@@ -48,7 +48,7 @@ window.SITE_CONFIG = {
       title: 'Nano Bot Warzone',
       name: 'Nano Battlebot Competition',
       logo: 'assets/logos/nano-bot-warzone.webp',
-      rulebook: '',
+      rulebook: 'https://drive.google.com/file/d/1cYQ8a43PrJPxgwMPoy87fuafPhx_ge2k/view?usp=drivesdk',
       form: ''
     },
     {
