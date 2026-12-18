@@ -76,8 +76,8 @@ window.SITE_CONFIG = {
       title: 'Frame & Focus',
       name: 'Mobile Photography Competition',
       logo: 'assets/logos/frame-and-focus.webp',
-      rulebook: '',
-      form: ''
+      rulebook: 'https://drive.google.com/file/d/12S2eL5iwZ702HvuksMKv8q-PVsdgTEU_/view?usp=drivesdk',
+      form: 'https://forms.gle/Dk1XRwNjcczoMQSJ9'
     }
   ]
 };
