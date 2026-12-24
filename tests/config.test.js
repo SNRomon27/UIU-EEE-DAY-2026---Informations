@@ -62,6 +62,12 @@ test('every competition has a logo file that exists', () => {
   }
 });
 
+test('status is either missing (open) or closed', () => {
+  for (const s of CFG.SEGMENTS) {
+    assert.ok(s.status === undefined || s.status === 'open' || s.status === 'closed', `${s.title}: status must be 'closed' or left out`);
+  }
+});
+
 test('rule book and registration links are empty or valid https links', () => {
   for (const s of CFG.SEGMENTS) {
     if (s.rulebook !== false) checkLink(s.rulebook, `${s.title} → rulebook`); // false = no rule book (empty cell)

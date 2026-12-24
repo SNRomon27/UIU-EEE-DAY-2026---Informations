@@ -5,6 +5,8 @@
  *     form: 'https://forms.gle/AbCdEf123',
  * Leave a link as '' and the page shows "Coming soon" in its place.
  * Set rulebook: false for a competition that has no rule book: its Register button is centred across both columns.
+ * Set status: 'closed' for a competition that has ended: its row gets an "Ended" badge and
+ * "Registration closed" replaces the Register button (the rule book stays readable).
  * Only https:// links are accepted (anything else is ignored and also shown as "Coming soon").
  * Run `npm test` before publishing: it checks every link and logo.
  */
@@ -56,21 +58,24 @@ window.SITE_CONFIG = {
       name: 'VLSI Design Competition',
       logo: 'assets/logos/vlsi-champs.webp',
       rulebook: 'https://drive.google.com/file/d/1pgBlf6D0OlGrl9E2fhllr_lAv3s62jL9/view?usp=sharing',
-      form: 'https://forms.gle/67ZAj6XVZSbF3RVt7'
+      form: 'https://forms.gle/67ZAj6XVZSbF3RVt7',
+      status: 'closed' // competition finished, registration closed
     },
     {
       title: 'MATLAB: Simulate & Innovate',
       name: 'MATLAB Competition',
       logo: 'assets/logos/matlab.webp',
       rulebook: 'https://drive.google.com/file/d/1sN4nx7TQEXhepZCyGyxUzhDYIe8ISB1y/view?usp=sharing',
-      form: 'https://forms.gle/RswxbgTNdwiSupmGA'
+      form: 'https://forms.gle/RswxbgTNdwiSupmGA',
+      status: 'closed' // competition finished, registration closed
     },
     {
       title: 'Circuit Master',
       name: 'Circuit Solving Competition',
       logo: 'assets/logos/circuit-master.webp',
       rulebook: false, // no rule book for this competition: Register is centred across both columns
-      form: 'https://forms.gle/GLw94zLsno2KcR4X8'
+      form: 'https://forms.gle/GLw94zLsno2KcR4X8',
+      status: 'closed' // competition finished, registration closed
     },
     {
       title: 'Frame & Focus',

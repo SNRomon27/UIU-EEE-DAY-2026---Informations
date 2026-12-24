@@ -19,7 +19,8 @@
   var ICONS = {
     book: '<path d="M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5z"/><path d="M5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3"/><path d="M9 7.5h6M9 11h4"/>',
     form: '<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1"/><path d="M8.5 10.5h7M8.5 14h7M8.5 17.5h4"/>',
-    ext: '<path d="M8 16 16 8M9.5 8H16v6.5"/>'
+    ext: '<path d="M8 16 16 8M9.5 8H16v6.5"/>',
+    lock: '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>'
   };
   function icon(name, extra) {
     return '<svg class="icon' + (extra ? ' ' + extra : '') + '" viewBox="0 0 24 24" aria-hidden="true">' + ICONS[name] + '</svg>';
@@ -94,7 +95,21 @@
       });
       th.appendChild(img);
 
-      var register = linkButton(s.form, 'Register', 'primary', s.title + ' registration form', 'form');
+      var closed = s.status === 'closed';
+      var register;
+      if (closed) { // competition finished: badge on the row, no Register link
+        tr.className = 'seg--closed';
+        var badge = document.createElement('span');
+        badge.className = 'seg__badge';
+        badge.textContent = 'Ended';
+        th.appendChild(badge);
+        register = document.createElement('span');
+        register.className = 'btn btn--closed';
+        register.setAttribute('aria-label', s.title + ': registration closed');
+        register.innerHTML = icon('lock') + '<span>Registration closed</span>'; // static markup only
+      } else {
+        register = linkButton(s.form, 'Register', 'primary', s.title + ' registration form', 'form');
+      }
       tr.appendChild(th);
 
       if (s.rulebook === false) {

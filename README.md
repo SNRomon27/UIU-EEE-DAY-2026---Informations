@@ -44,6 +44,7 @@ PRIZE_COMPETITIONS: 6,   // "Across 6 competitions" under the amount
 
 Keep these the same as in the dashboard's `js/config.js` so both sites agree.
 
+- A competition that has finished uses `status: 'closed'`: its row gets an **Ended** badge and **Registration closed** replaces the Register button; the rule book stays readable. VLSI Champs, MATLAB: Simulate & Innovate and Circuit Master are set this way. Delete the line to open it again.
 - A competition with no rule book at all uses `rulebook: false`: its row has no Rule Book cell and the Register button is centred across both columns (Circuit Master is set this way).
 - If a link is left as `''`, the page shows **"Coming soon"** in its place, so you can publish before every link is ready.
 - Only `https://` links are used. Anything else is treated as missing.
