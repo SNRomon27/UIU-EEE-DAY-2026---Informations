@@ -95,14 +95,16 @@
       });
       th.appendChild(img);
 
-      var closed = s.status === 'closed';
+      var ended = s.status === 'closed'; // competition finished
       var register;
-      if (closed) { // competition finished: badge on the row, no Register link
-        tr.className = 'seg--closed';
-        var badge = document.createElement('span');
-        badge.className = 'seg__badge';
-        badge.textContent = 'Ended';
-        th.appendChild(badge);
+      if (ended || s.status === 'registration-closed') { // no Register link any more
+        if (ended) { // finished: "Ended" badge and greyed logo on the row
+          tr.className = 'seg--closed';
+          var badge = document.createElement('span');
+          badge.className = 'seg__badge';
+          badge.textContent = 'Ended';
+          th.appendChild(badge);
+        }
         register = document.createElement('span');
         register.className = 'btn btn--closed';
         register.setAttribute('aria-label', s.title + ': registration closed');

@@ -7,6 +7,8 @@
  * Set rulebook: false for a competition that has no rule book: its Register button is centred across both columns.
  * Set status: 'closed' for a competition that has ended: its row gets an "Ended" badge and
  * "Registration closed" replaces the Register button (the rule book stays readable).
+ * Set status: 'registration-closed' when only registration has closed (the competition is still to come):
+ * "Registration closed" replaces the Register button, with no "Ended" badge.
  * Only https:// links are accepted (anything else is ignored and also shown as "Coming soon").
  * Run `npm test` before publishing: it checks every link and logo.
  */
@@ -82,7 +84,8 @@ window.SITE_CONFIG = {
       name: 'Mobile Photography Competition',
       logo: 'assets/logos/frame-and-focus.webp',
       rulebook: 'https://drive.google.com/file/d/11Ukm6KthGMj83kw3SgQ92oMzujEqG-L6/view?usp=drivesdk',
-      form: 'https://forms.gle/Dk1XRwNjcczoMQSJ9'
+      form: 'https://forms.gle/Dk1XRwNjcczoMQSJ9',
+      status: 'registration-closed' // registration closed; competition not over yet
     }
   ]
 };

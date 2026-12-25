@@ -62,9 +62,10 @@ test('every competition has a logo file that exists', () => {
   }
 });
 
-test('status is either missing (open) or closed', () => {
+test('status is either missing (open), closed or registration-closed', () => {
   for (const s of CFG.SEGMENTS) {
-    assert.ok(s.status === undefined || s.status === 'open' || s.status === 'closed', `${s.title}: status must be 'closed' or left out`);
+    assert.ok([undefined, 'open', 'closed', 'registration-closed'].includes(s.status),
+      `${s.title}: status must be 'closed', 'registration-closed' or left out`);
   }
 });
 
